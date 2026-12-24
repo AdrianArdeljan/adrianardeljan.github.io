@@ -63,7 +63,15 @@ footer span{color:var(--muted)}
 .install h2{margin:15px 0 24px}
 .install .text{max-width:43ch}
 .install .actions{margin-top:24px}
+.install>div{min-width:0}
+.guide{margin-top:22px;font-size:15px}
+.guide a{color:var(--green);font-weight:560}
+.setup{padding-left:1.55em;margin-bottom:18px}
+.setup li+li{margin-top:12px}
+.setup li::marker{color:var(--green);font-weight:650}
+.setup code{white-space:nowrap;color:var(--ink);font-size:.92em}
 .command{border-radius:17px;overflow:hidden}
+.command pre{white-space:pre-wrap;text-wrap:balance;line-height:1.6}
 .controls{border-bottom:1px solid var(--line);padding:12px 22px;font-size:14px;color:var(--muted)}
 .controls button{border:1px solid #5b727e;color:white;border-radius:8px;padding:5px 12px;background:transparent}
 .controls button:hover{color:var(--mint)}
